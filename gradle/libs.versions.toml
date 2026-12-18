@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.4.21"
-jackson = "2.23.0"
+jackson = "2.23.1"
 clikt = "5.2.1"
 okhttp = "5.5.1"
 ktlint = "1.8.0"
