@@ -5,8 +5,13 @@ on:
     branches:
       - master
 
+permissions: {}
+
 jobs:
   build:
+    permissions:
+      contents: read
+      packages: write
     env:
       USERNAME: suer
       TOKEN: ${{ secrets.GITHUB_TOKEN }}
